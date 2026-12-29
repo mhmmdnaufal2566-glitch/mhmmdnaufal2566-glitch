@@ -1,5 +1,3 @@
-
-```markdown
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:0369A1&height=220&section=header&text=MUHAMMAD%20NAUFAL%20AL%20ALI&fontSize=35&fontColor=E0F2FE&fontAlignY=38&desc=Software%20Developer%20%7C%20Technology%20Enthusiast&descSize=14&descAlignY=58&animation=fadeIn" width="100%" />
